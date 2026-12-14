@@ -8,9 +8,9 @@
 
 **Status:** 🟢 Current Day
 
-- [ ] Project Introduction
-- [ ] Problem Statement
-- [ ] Project Objectives
+- [x] ~~Project Introduction~~
+- [x] ~~Problem Statement~~
+- [x] ~~Project Objectives~~
 - [ ] Functional Requirements
 - [ ] Non-Functional Requirements
 - [ ] Project Scope and Limitations
