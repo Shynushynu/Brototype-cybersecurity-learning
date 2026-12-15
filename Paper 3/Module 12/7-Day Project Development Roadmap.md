@@ -11,10 +11,10 @@
 - [x] ~~Project Introduction~~
 - [x] ~~Problem Statement~~
 - [x] ~~Project Objectives~~
-- [ ] Functional Requirements
-- [ ] Non-Functional Requirements
-- [ ] Project Scope and Limitations
-- [ ] Initial Planning Documentation
+- [x] ~~Functional Requirements~~
+- [x] ~~Non-Functional Requirements~~
+- [x] ~~Project Scope and Limitations~~
+- [x] ~~Initial Planning Documentation~~
 
 ---
 
