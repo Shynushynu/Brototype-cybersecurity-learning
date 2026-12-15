@@ -20,13 +20,13 @@
 
 ## 📌 Day 2 – Research & Architecture
 
-- [ ] Research Existing Security Tools
-- [ ] Technology Stack
-- [ ] Python Libraries
-- [ ] System Architecture
-- [ ] Scanning Engine Design
-- [ ] CLI and Flask Architecture
-- [ ] GitHub Repository and Folder Structure
+- [x] ~~Research Existing Security Tools~~
+- [x] ~~Technology Stack~~
+- [x] ~~Python Libraries~~
+- [x] ~~System Architecture~~
+- [x] ~~Scanning Engine Design~~
+- [x] ~~CLI and Flask Architecture~~
+- [x] ~~GitHub Repository and Folder Structure~~
 
 ---
 
